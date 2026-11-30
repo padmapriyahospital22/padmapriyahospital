@@ -38,6 +38,12 @@ export default function DoctorCard({ doctor }) {
             </Link>
           </h3>
 
+          {doctor.title && (
+            <p className="text-xs font-semibold text-[#78266F] mt-0.5">
+              {doctor.title}
+            </p>
+          )}
+
           <p className="text-xs text-[#69636E] mt-0.5">
             {doctor.qualifications}
           </p>

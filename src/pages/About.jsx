@@ -65,7 +65,7 @@ export default function About() {
           Now, under new management, we have renewed our commitment to providing comprehensive, affordable, and advanced medical care.
         </p>
         <p className="text-xs sm:text-sm text-[#69636E] leading-relaxed">
-          The hospital is led by <strong className="text-[#24212A]">Dr. Kanmani Ganesh, Senior Gynaecologist</strong> and <strong className="text-[#24212A]">Dr. Gokulakrishnan, Critical Care Consultant</strong>, bringing together expertise in women's health and critical care to serve our community better.
+          The hospital is led by <strong className="text-[#24212A]">Dr. K. Kanmani Ganesh, Senior Gynaecologist</strong> and <strong className="text-[#24212A]">Dr. G. Gokulakrishnan, Critical Care Consultant</strong>, bringing together expertise in women's health and critical care to serve our community better.
         </p>
       </div>
 
@@ -80,7 +80,7 @@ export default function About() {
               Clinical Leadership — Women's Health
             </span>
             <h3 className="text-base font-bold text-[#24212A]">
-              Dr. Kanmani Ganesh
+              Dr. K. Kanmani Ganesh
             </h3>
             <p className="text-xs font-semibold text-[#155943]">
               Senior Gynaecologist & Chief Consultant
@@ -95,7 +95,7 @@ export default function About() {
               Critical Care & Emergency Leadership
             </span>
             <h3 className="text-base font-bold text-[#24212A]">
-              Dr. Gokulakrishnan
+              Dr. G. Gokulakrishnan
             </h3>
             <p className="text-xs font-semibold text-[#78266F]">
               Critical Care Consultant
@@ -171,7 +171,7 @@ export default function About() {
           </div>
           <div className="flex items-center gap-2">
             <Check className="w-4 h-4 text-[#155943] shrink-0" />
-            <span>Led by Dr. Kanmani Ganesh (Gynaecology) & Dr. Gokulakrishnan (Critical Care)</span>
+            <span>Led by Dr. K. Kanmani Ganesh (Gynaecology) & Dr. G. Gokulakrishnan (Critical Care)</span>
           </div>
           <div className="flex items-center gap-2">
             <Check className="w-4 h-4 text-[#155943] shrink-0" />

@@ -92,7 +92,7 @@ export default function Specialities() {
           </div>
           <div className="p-3 bg-white rounded border border-[#E5E1E7] space-y-1">
             <h3 className="font-bold text-[#78266F]">Multispecialty & Critical Care</h3>
-            <p className="text-[#69636E]">Admission and management of general medical and surgical patients with round-the-clock monitoring under Dr. Gokulakrishnan.</p>
+            <p className="text-[#69636E]">Admission and management of general medical and surgical patients with round-the-clock monitoring under Dr. G. Gokulakrishnan.</p>
           </div>
           <div className="p-3 bg-white rounded border border-[#E5E1E7] space-y-1">
             <h3 className="font-bold text-[#155943]">Oncology Services</h3>

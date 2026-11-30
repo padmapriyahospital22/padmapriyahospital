@@ -63,12 +63,12 @@ export const hospitalInfo = {
     newManagement: "Now, under new management, we have renewed our commitment to providing comprehensive, affordable, and advanced medical care.",
     leaders: [
       {
-        name: "Dr. Kanmani Ganesh",
+        name: "Dr. K. Kanmani Ganesh",
         role: "Senior Gynaecologist & Chief Consultant",
         specialty: "Obstetrics, Gynaecology & Infertility"
       },
       {
-        name: "Dr. Gokulakrishnan",
+        name: "Dr. G. Gokulakrishnan",
         role: "Critical Care Consultant",
         specialty: "Critical Care & Emergency Medicine"
       }
@@ -114,6 +114,7 @@ export const doctorCategories = [
   "Medical Gastroenterology",
   "Urology",
   "Rheumatology",
+  "Nutrition & Diet Counselling",
   "Orthopaedics & Joint Care",
   "General Medicine",
   "Diabetology & General Medicine",
@@ -136,7 +137,7 @@ export const doctorCategories = [
 export const doctorsData = [
   {id: "dr-k-kanmani-ganesh",
     slug: "dr-k-kanmani-ganesh",
-    name: "Dr. Kanmani Ganesh",
+    name: "Dr. K. Kanmani Ganesh",
     title: "Senior Gynaecologist | Fertility Specialist | Laparoscopic Surgeon",
     hospitalDesignation: "Chief Consultant – Sri PadmaPriya Hospital, Adyar",
     qualifications: "M.D. (Obstetrics & Gynaecology), DGO",
@@ -217,10 +218,10 @@ export const doctorsData = [
   {id: "dr-ishwarya-muralidharan",
     slug: "dr-ishwarya-muralidharan",
     name: "Dr. Ishwarya Muralidharan",
-    title: "Director & Consultant Physician",
+    title: "Family Healthcare Consultant",
     qualifications: "MBBS, MD",
-    speciality: "General & Internal Medicine | Hospital Leadership",
-    category: "General Medicine",
+    speciality: "Nutrition & Diet Counselling",
+    category: "Nutrition & Diet Counselling",
     photo: "/images/doctors_clean/dr_ishwarya_muralidharan_white.webp",
     cardImage: null,
     registrationNumber: "Verified Consultant",
@@ -229,16 +230,20 @@ export const doctorsData = [
     isFeeVerified: false,
     schedule: "By Prior Appointment (Please contact hospital reception)",
     isScheduleVerified: false,
-    availabilityType: "Director & OPD Consultations",
-    experienceSummary: "Hospital Director and Consultant Physician leading clinical excellence, patient-centric quality standards, internal medicine consultations, and preventive health initiatives at Sri Padmapriya Hospital.",
+    availabilityType: "Family Healthcare & Nutrition Consultations",
+    experienceSummary: "Family Healthcare Consultant specializing in nutrition & diet counselling, family medicine, metabolic wellness, and preventive lifestyle healthcare at Sri Padmapriya Hospital, Adyar.",
     specialInterests: [
-      "Hospital Clinical Direction & Quality Governance",
-      "General & Internal Medicine Consultations",
-      "Preventive Health Checkups & Lifestyle Wellness",
-      "Women's Adult Health & Chronic Disease Management"
+      "Nutrition & Diet Counselling",
+      "Family Healthcare & Preventive Medicine",
+      "Lifestyle Wellness & Metabolic Health",
+      "Preventive Health Checkups & Nutritional Assessment"
+    ],
+    qualificationsList: [
+      "MBBS",
+      "MD"
     ],
     rosterApproved: true,
-    verificationNotes: "Dr. Ishwarya Muralidharan MBBS, MD. Director, Sri Padmapriya Hospital."
+    verificationNotes: "Dr. Ishwarya Muralidharan MBBS, MD. Family Healthcare Consultant."
   },
   {id: "dr-s-v-sangeetha",
     slug: "dr-s-v-sangeetha",
@@ -899,6 +904,13 @@ export const clinicalSpecialties = [
     title: "Rheumatology & Autoimmune Care",
     icon: "Bone",
     description: "Specialized evaluation and clinical management of rheumatoid arthritis, autoimmune conditions, connective tissue diseases, and joint pain.",
+    href: "/specialities"
+  },
+  {
+    id: "nutrition-diet-counselling",
+    title: "Nutrition & Diet Counselling",
+    icon: "HeartHandshake",
+    description: "Personalized nutrition planning, family dietary guidance, metabolic health support, and preventive wellness consultations.",
     href: "/specialities"
   }
 ];
