@@ -877,6 +877,64 @@ export const doctorsData = [
     rosterApproved: true,
     verificationNotes: "Associate Professor in Obstetrics and Gynaecology, MMC, IOG. MD, DGO, DNB, MRCOG, FICOG, MNAMS, CIMP, FAGE. Consultation by prior appointment."
   },
+  {
+    id: "dr-d-narmadha",
+    slug: "dr-d-narmadha",
+    name: "Dr. D. Narmadha",
+    title: "Professor, Madras Medical College | Senior Consultant",
+    qualifications: "MD, DNB, MRCOG, MNAMS, FICOG",
+    speciality: "Obstetrics & Gynaecology",
+    category: "Obstetrics & Gynaecology",
+    photo: "/images/doctors_clean/dr_d_narmadha_white.webp",
+    cardImage: null,
+    registrationNumber: "Verified Consultant",
+    isRegistrationVerified: true,
+    opdFee: "Pending Confirmation",
+    isFeeVerified: false,
+    schedule: "Consultation By Prior Appointment (Please contact hospital reception)",
+    isScheduleVerified: false,
+    availabilityType: "Specialist OPD (By Appointment)",
+    experienceSummary: "Professor at Madras Medical College and Senior Consultant with 24 years in Tamil Nadu Government Service, specializing in high-risk obstetrics, cardio-obstetrics, colposcopy, and comprehensive maternal healthcare at Sri Padmapriya Hospital, Adyar.",
+    professionalDesignations: [
+      "Professor, Madras Medical College",
+      "Senior Consultant, Chennai National Hospital & VS Hospital"
+    ],
+    education: [
+      "Graduated from Kilpauk Medical College",
+      "Postgraduation from Madras Medical College"
+    ],
+    memberships: [
+      "Member of the National Academy of Medical Sciences",
+      "Member of the Royal College of Obstetricians and Gynaecologists, United Kingdom",
+      "Member of OGSSI Urogynaec Committee (2026)"
+    ],
+    experienceDetails: [
+      "In Tamil Nadu Government Service for the past 24 years",
+      "Undergraduate and postgraduate teacher for the past 18 years",
+      "Undergraduate and postgraduate examiner",
+      "State Trainer in Colposcopy and CEMONC Modules",
+      "Trained numerous batches of Medical Officers across the state in CEMONC, BMONC Centres and Colposcopy"
+    ],
+    awards: [
+      "Presented various papers and posters at national and state-level conferences",
+      "Best Paper Presentation Award at AICOG 2025 and AICOG 2026",
+      "Best Doctor Award from the Government of Tamil Nadu in 2018 and 2023"
+    ],
+    specialInterests: [
+      "High-Risk Obstetrics",
+      "Cardio-Obstetrics"
+    ],
+    qualificationsList: [
+      "MD",
+      "DNB",
+      "MRCOG",
+      "MNAMS",
+      "FICOG"
+    ],
+    altText: "Dr. D. Narmadha - Professor of Obstetrics and Gynaecology at Sri Padmapriya Hospital, Adyar, Chennai",
+    rosterApproved: true,
+    verificationNotes: "Professor, Madras Medical College. Senior Consultant. MD, DNB, MRCOG, MNAMS, FICOG. Consultation by prior appointment."
+  },
     {id: "dr-k-gowthame",
     slug: "dr-k-gowthame",
     name: "Dr. K. Gowthame",

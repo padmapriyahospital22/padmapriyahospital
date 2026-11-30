@@ -164,6 +164,40 @@ export default function DoctorProfile() {
               {doctor.experienceSummary}
             </p>
 
+            {/* Professional Designations */}
+            {doctor.professionalDesignations && (
+              <div className="pt-2">
+                <h3 className="text-xs font-bold text-[#24212A] uppercase tracking-wider mb-2">
+                  Professional Designations
+                </h3>
+                <div className="space-y-1.5 text-xs text-[#24212A]">
+                  {doctor.professionalDesignations.map((desig, i) => (
+                    <div key={i} className="flex items-start gap-2 p-2 rounded-md bg-[#FAF9FB] border border-[#E5E1E7]">
+                      <Check className="w-3.5 h-3.5 text-[#78266F] shrink-0 mt-0.5" />
+                      <span>{desig}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Education & Medical Training */}
+            {doctor.education && (
+              <div className="pt-2">
+                <h3 className="text-xs font-bold text-[#24212A] uppercase tracking-wider mb-2">
+                  Education & Medical Training
+                </h3>
+                <div className="space-y-1.5 text-xs text-[#24212A]">
+                  {doctor.education.map((edu, i) => (
+                    <div key={i} className="flex items-start gap-2 p-2 rounded-md bg-[#FAF9FB] border border-[#E5E1E7]">
+                      <Check className="w-3.5 h-3.5 text-[#155943] shrink-0 mt-0.5" />
+                      <span>{edu}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
             {/* Special Training / Professional Degrees */}
             {doctor.qualificationsList && (
               <div className="pt-2">
