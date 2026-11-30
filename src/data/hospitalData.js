@@ -762,6 +762,38 @@ export const doctorsData = [
     rosterApproved: true,
     verificationNotes: "Consultant Rheumatologist. Consultation by appointment. OPD consultation timings and fee pending confirmation."
   },
+  {
+    id: "dr-kalaivani-k",
+    slug: "dr-kalaivani-k",
+    name: "Dr. Kalaivani K",
+    title: "Consultant Obstetrician & Gynaecologist",
+    qualifications: "D.G.O., M.S. (Obstetrics & Gynaecology), FICOG",
+    speciality: "Obstetrics & Gynaecology",
+    category: "Obstetrics & Gynaecology",
+    photo: "/images/doctors_clean/dr_kalaivani_k_white.webp",
+    cardImage: null,
+    registrationNumber: "Pending Verification",
+    isRegistrationVerified: false,
+    opdFee: "Pending Confirmation",
+    isFeeVerified: false,
+    schedule: "Consultation By Appointment",
+    isScheduleVerified: false,
+    availabilityType: "Specialist OPD (By Appointment)",
+    experienceSummary: "Consultant Obstetrician & Gynaecologist specializing in comprehensive obstetric care, women's health, antenatal evaluation, and gynaecological consultations at Sri Padmapriya Hospital, Adyar.",
+    specialInterests: [
+      "Obstetrics & Antenatal Care",
+      "Gynaecological Health & Preventive Screenings",
+      "Comprehensive Women's Healthcare & Wellness"
+    ],
+    qualificationsList: [
+      "D.G.O.",
+      "M.S. (Obstetrics & Gynaecology)",
+      "FICOG"
+    ],
+    altText: "Dr. Kalaivani K - Obstetrician & Gynaecologist at Sri Padmapriya Hospital, Adyar, Chennai",
+    rosterApproved: true,
+    verificationNotes: "Consultant Obstetrician & Gynaecologist. D.G.O., M.S. (Obstetrics & Gynaecology), FICOG. Consultation by appointment. Timings and fee pending confirmation."
+  },
     {id: "dr-k-gowthame",
     slug: "dr-k-gowthame",
     name: "Dr. K. Gowthame",

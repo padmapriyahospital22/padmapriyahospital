@@ -11,7 +11,7 @@ export default function DoctorCard({ doctor }) {
         {doctor.photo ? (
           <img
             src={doctor.photo}
-            alt={doctor.name}
+            alt={doctor.altText || `${doctor.name} - ${doctor.speciality.split('|')[0].trim()} at Sri Padmapriya Hospital`}
             className="w-full h-full object-cover object-top"
             loading="lazy"
           />

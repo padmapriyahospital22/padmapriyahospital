@@ -115,7 +115,7 @@ export default function DoctorProfile() {
               {doctor.photo ? (
                 <img
                   src={doctor.photo}
-                  alt={doctor.name}
+                  alt={doctor.altText || `${doctor.name} - ${primarySpecialty} at Sri Padmapriya Hospital`}
                   className="w-full h-full object-contain object-bottom"
                 />
               ) : (
