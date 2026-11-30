@@ -794,6 +794,89 @@ export const doctorsData = [
     rosterApproved: true,
     verificationNotes: "Consultant Obstetrician & Gynaecologist. D.G.O., M.S. (Obstetrics & Gynaecology), FICOG. Consultation by appointment. Timings and fee pending confirmation."
   },
+  {
+    id: "dr-meena-mahalingam",
+    slug: "dr-meena-mahalingam",
+    name: "Dr. Meena Mahalingam",
+    title: "Associate Professor in Obstetrics and Gynaecology, MMC, IOG",
+    qualifications: "MD, DGO, DNB, MRCOG, FICOG, MNAMS, CIMP, FAGE",
+    speciality: "Obstetrics & Gynaecology",
+    category: "Obstetrics & Gynaecology",
+    photo: "/images/doctors_clean/dr_meena_mahalingam_white.webp",
+    cardImage: null,
+    registrationNumber: "Verified Consultant",
+    isRegistrationVerified: true,
+    opdFee: "Pending Confirmation",
+    isFeeVerified: false,
+    schedule: "Consultation By Prior Appointment (Please contact hospital reception)",
+    isScheduleVerified: false,
+    availabilityType: "Specialist OPD (By Appointment)",
+    experienceSummary: "Associate Professor in Obstetrics and Gynaecology at MMC, IOG with 23 years of tertiary-care teaching institute experience, specializing in urogynaecology, endoscopy, microsurgery, high-risk obstetrics, and women's health at Sri Padmapriya Hospital, Adyar.",
+    specialInterests: [
+      "Urogynaecology & Pelvic Floor Disorders",
+      "Gynaecological Endoscopy & Minimally Invasive Surgery",
+      "Microsurgery & Reproductive Health",
+      "High-Risk Obstetrics & Antenatal Care"
+    ],
+    specialTraining: [
+      "Urogynaecology",
+      "Microsurgery",
+      "Endoscopy",
+      "Instructor – Basic Newborn Care and Resuscitation Programme under IAP"
+    ],
+    experienceDetails: [
+      "23 years in a tertiary-care teaching institute (MMC, IOG)"
+    ],
+    teachingExperience: [
+      "Master Trainer, EmONC",
+      "Faculty and organising member at national and international conferences",
+      "District instructor in IAP-NRP-FGM: training of healthcare workers in NRP"
+    ],
+    professionalRoles: [
+      "Secretary, OGSSI (2025–2026)",
+      "Executive Committee Member, OGSSI (2026–2028)",
+      "Adolescent Committee, South Zone Coordinator, FOGSI",
+      "Committee Chairperson, Midlife Committee, OGSSI"
+    ],
+    memberships: [
+      "FOGSI",
+      "OGSSI",
+      "IUGA",
+      "URPSSI",
+      "CMS",
+      "IMS",
+      "ATNRCOG",
+      "FEPPA",
+      "SOVSIFC"
+    ],
+    academicResearch: [
+      "10 publications, including 5 original articles"
+    ],
+    communityParticipation: [
+      "Adolescent health camps",
+      "Blood bank camps",
+      "District instructor in IAP-NRP-FGM: training of healthcare workers in NRP"
+    ],
+    awards: [
+      "Scholarship from IUGA to attend an IUGA conference in Italy",
+      "Best Doctor Award from the District Collector (2024 and 2025)",
+      "Awards for scientific paper presentations",
+      "Dr. Duru Shah Award for Best Paper at IMSCON 2026"
+    ],
+    qualificationsList: [
+      "MD",
+      "DGO",
+      "DNB",
+      "MRCOG",
+      "FICOG",
+      "MNAMS",
+      "CIMP",
+      "FAGE"
+    ],
+    altText: "Dr. Meena Mahalingam - Associate Professor in Obstetrics and Gynaecology at Sri Padmapriya Hospital, Adyar, Chennai",
+    rosterApproved: true,
+    verificationNotes: "Associate Professor in Obstetrics and Gynaecology, MMC, IOG. MD, DGO, DNB, MRCOG, FICOG, MNAMS, CIMP, FAGE. Consultation by prior appointment."
+  },
     {id: "dr-k-gowthame",
     slug: "dr-k-gowthame",
     name: "Dr. K. Gowthame",

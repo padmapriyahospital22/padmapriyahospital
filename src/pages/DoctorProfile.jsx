@@ -261,6 +261,22 @@ export default function DoctorProfile() {
               </div>
             )}
 
+            {doctor.professionalRoles && (
+              <div className="pt-2">
+                <h3 className="text-xs font-bold text-[#24212A] uppercase tracking-wider mb-2">
+                  Professional & Academic Leadership Roles
+                </h3>
+                <div className="space-y-1.5 text-xs text-[#24212A]">
+                  {doctor.professionalRoles.map((role, i) => (
+                    <div key={i} className="flex items-start gap-2 p-2 rounded-md bg-[#FAF9FB] border border-[#E5E1E7]">
+                      <Check className="w-3.5 h-3.5 text-[#78266F] shrink-0 mt-0.5" />
+                      <span>{role}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
             {doctor.academicResearch && (
               <div className="pt-2">
                 <h3 className="text-xs font-bold text-[#24212A] uppercase tracking-wider mb-2">
@@ -271,6 +287,22 @@ export default function DoctorProfile() {
                     <div key={i} className="flex items-start gap-2 p-2 rounded-md bg-[#FAF9FB] border border-[#E5E1E7]">
                       <Check className="w-3.5 h-3.5 text-[#155943] shrink-0 mt-0.5" />
                       <span>{res}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {doctor.communityParticipation && (
+              <div className="pt-2">
+                <h3 className="text-xs font-bold text-[#24212A] uppercase tracking-wider mb-2">
+                  Community Participation & Social Initiatives
+                </h3>
+                <div className="space-y-1.5 text-xs text-[#24212A]">
+                  {doctor.communityParticipation.map((cp, i) => (
+                    <div key={i} className="flex items-start gap-2 p-2 rounded-md bg-[#FAF9FB] border border-[#E5E1E7]">
+                      <Check className="w-3.5 h-3.5 text-[#155943] shrink-0 mt-0.5" />
+                      <span>{cp}</span>
                     </div>
                   ))}
                 </div>
