@@ -31,7 +31,7 @@ export default function DoctorProfile() {
         "@type": "Physician",
         "@id": `https://www.padmapriyahospital.com/doctors/${doctor.slug}#physician`,
         "name": doctor.name,
-        "jobTitle": doctor.title,
+        ...(doctor.title ? { "jobTitle": doctor.title } : {}),
         "description": doctor.experienceSummary || `Consult ${doctor.name}, ${primarySpecialty} at Sri Padmapriya Hospital, Adyar, Chennai.`,
         "url": `https://www.padmapriyahospital.com/doctors/${doctor.slug}`,
         "image": doctor.photo ? `https://www.padmapriyahospital.com${doctor.photo}` : "https://www.padmapriyahospital.com/images/brand/official_hospital_logo.png",
@@ -129,9 +129,11 @@ export default function DoctorProfile() {
           {/* Right: Info */}
           <div className="md:col-span-8 space-y-4">
             <div>
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-[#155943]">
-                {doctor.title}
-              </span>
+              {doctor.title && (
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-[#155943]">
+                  {doctor.title}
+                </span>
+              )}
               {doctor.hospitalDesignation && (
                 <span className="block text-[11px] font-bold text-[#78266F] uppercase tracking-wider mt-0.5">
                   {doctor.hospitalDesignation}
@@ -154,23 +156,6 @@ export default function DoctorProfile() {
             <p className="text-xs sm:text-sm text-[#24212A] leading-relaxed">
               {doctor.experienceSummary}
             </p>
-
-            {/* Professional Designations */}
-            {doctor.professionalDesignations && (
-              <div className="pt-2">
-                <h3 className="text-xs font-bold text-[#24212A] uppercase tracking-wider mb-2">
-                  Professional Designations
-                </h3>
-                <div className="space-y-1.5 text-xs text-[#24212A]">
-                  {doctor.professionalDesignations.map((desig, i) => (
-                    <div key={i} className="flex items-start gap-2 p-2 rounded-md bg-[#FAF9FB] border border-[#E5E1E7]">
-                      <Check className="w-3.5 h-3.5 text-[#78266F] shrink-0 mt-0.5" />
-                      <span>{desig}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
 
             {/* Education & Medical Training */}
             {doctor.education && (
@@ -232,22 +217,6 @@ export default function DoctorProfile() {
                     <div key={i} className="flex items-center gap-2 p-2 rounded-md bg-[#FAF9FB] border border-[#E5E1E7]">
                       <Check className="w-3.5 h-3.5 text-[#155943] shrink-0" />
                       <span>{st}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {doctor.teachingExperience && (
-              <div className="pt-2">
-                <h3 className="text-xs font-bold text-[#24212A] uppercase tracking-wider mb-2">
-                  Teaching & Academic Experience
-                </h3>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-[#24212A]">
-                  {doctor.teachingExperience.map((exp, i) => (
-                    <div key={i} className="flex items-center gap-2 p-2 rounded-md bg-[#FAF9FB] border border-[#E5E1E7]">
-                      <Check className="w-3.5 h-3.5 text-[#155943] shrink-0" />
-                      <span>{exp}</span>
                     </div>
                   ))}
                 </div>

@@ -237,9 +237,11 @@ export default function DoctorShowcase({
               {currentDoctor.name}
             </h3>
 
-            <p className="text-sm font-medium text-emerald-300">
-              {currentDoctor.title}
-            </p>
+            {currentDoctor.title && (
+              <p className="text-sm font-medium text-emerald-300">
+                {currentDoctor.title}
+              </p>
+            )}
           </div>
 
           {/* Quick Qualifications & Schedule Grid */}

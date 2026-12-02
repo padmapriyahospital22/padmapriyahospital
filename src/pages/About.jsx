@@ -86,7 +86,7 @@ export default function About() {
               Senior Gynaecologist & Chief Consultant
             </p>
             <p className="text-xs text-[#69636E] leading-relaxed pt-1">
-              Guiding comprehensive obstetrics, fertility care, advanced laparoscopic surgeries, and high-risk pregnancy management with over 24 years of teaching and surgical expertise.
+              Guiding comprehensive obstetrics, fertility care, advanced laparoscopic surgeries, and high-risk pregnancy management with over 24 years of clinical and surgical expertise.
             </p>
           </div>
 

@@ -172,15 +172,8 @@ export const doctorsData = [
       "Operative Hystero-Laparoscopy",
       "Colposcopy"
     ],
-    teachingExperience: [
-      "Undergraduate Teaching: 24 Years",
-      "Postgraduate Teaching: 19 Years",
-      "Undergraduate Examiner: 16 Years",
-      "Faculty for UG / PG Training Programs"
-    ],
     academicResearch: [
-      "Published Papers in International Journal of Reproduction, Contraception, Obstetrics & Gynaecology",
-      "Active Faculty for Academic Conferences and Workshops"
+      "Published Papers in International Journal of Reproduction, Contraception, Obstetrics & Gynaecology"
     ],
     memberships: [
       "FOGSI – Federation of Obstetric and Gynaecological Societies of India",
@@ -344,7 +337,7 @@ export const doctorsData = [
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
-    experienceSummary: "University Gold Medalist & Associate Professor with extensive surgical oncology expertise spanning breast oncology & oncoplasty, gastrointestinal cancer resections, head & neck cancers, gynaecological malignancies, and bone/soft tissue sarcoma surgery.",
+    experienceSummary: "University Gold Medalist and Senior Consultant Surgical Oncologist & Robotic Surgeon with extensive surgical oncology expertise spanning breast oncology & oncoplasty, gastrointestinal cancer resections, head & neck cancers, gynaecological malignancies, and bone/soft tissue sarcoma surgery.",
     specialInterests: [
       "Breast Cancer Surgery & Oncomammoplasty",
       "Gastrointestinal & Colorectal Cancer Surgeries",
@@ -353,7 +346,7 @@ export const doctorsData = [
       "Limb-sparing Surgery for Bone & Soft Tissue Tumors"
     ],
     rosterApproved: true,
-    verificationNotes: "TNMC Regn No. 71302. University Gold Medalist in MBBS, MS (Gen Surg) and M.Ch. (Surgical Oncology). Associate Professor at Kalaignar Centenary Hospital & Senior Consultant Surgical Oncologist."
+    verificationNotes: "TNMC Regn No. 71302. University Gold Medalist in MBBS, MS (Gen Surg) and M.Ch. (Surgical Oncology). Senior Consultant Surgical Oncologist."
   },
   {
     id: "dr-shanmuga-prakash-r",
@@ -461,26 +454,25 @@ export const doctorsData = [
     id: "dr-hameedullah",
     slug: "dr-hameedullah",
     name: "Dr. A. Hameedullah",
-    title: "Professor of Dermatology (Retd.)",
+    title: null,
     qualifications: "M.D. (Derm), D.D.",
     speciality: "Dermatology & Venereology",
     category: "Dermatology",
     photo: "/images/doctors_clean/dr_hameedullah_white.webp",
     cardImage: null,
-    registrationNumber: "Verified (Retd. Prof)",
+    registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
-    experienceSummary: "Former Professor of Dermatology at Chengalpattu Medical College (Retd.). Highly experienced clinical dermatologist specializing in chronic skin disorders, pediatric and adult dermatological care, allergic dermatoses, and inpatient dermatology.",
+    experienceSummary: "Experienced clinical dermatologist specializing in chronic skin disorders, pediatric and adult dermatological care, and allergic dermatoses.",
     specialInterests: [
       "Clinical Dermatology & Psoriasis",
       "Eczema, Allergic Skin Disorders & Urticaria",
-      "Inpatient (IP) Dermatological Consultations",
       "Infectious Skin Conditions & Scalp Disorders"
     ],
     rosterApproved: true,
-    verificationNotes: "Professor of Dermatology at Chengalpet Medical College (Retd.)."
+    verificationNotes: "Dr. A. Hameedullah M.D. (Derm), D.D. Dermatology & Venereology."
   },
   {
     id: "dr-g-rangarajan",
@@ -497,7 +489,7 @@ export const doctorsData = [
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
-    experienceSummary: "Distinguished surgeon and Assistant Professor at Stanley Medical College, specializing in modern laparoscopic surgeries, diabetic foot care, advanced wound management, and laser interventions.",
+    experienceSummary: "Distinguished surgeon specializing in modern laparoscopic surgeries, diabetic foot care, advanced wound management, and laser interventions.",
     specialInterests: [
       "Diabetic Foot & Chronic Wound Care",
       "Laser & Minimally Invasive Surgery",
@@ -505,7 +497,7 @@ export const doctorsData = [
       "General Surgical & Emergency Interventions"
     ],
     rosterApproved: true,
-    verificationNotes: "Visiting card verified for Regn No. 75994, qualifications, academic post (Stanley Medical College), and sub-specialties. Hospital consultation details on enquiry."
+    verificationNotes: "Visiting card verified for Regn No. 75994, qualifications, and sub-specialties. Hospital consultation details on enquiry."
   },
   {
     id: "dr-t-chandru",
@@ -567,18 +559,18 @@ export const doctorsData = [
     id: "prof-dr-g-venkatesan",
     slug: "prof-dr-g-venkatesan",
     name: "Prof. Dr. G. Venkatesan",
-    title: "Professor & Consultant Physician / Pulmonologist",
+    title: "Consultant Physician / Pulmonologist",
     qualifications: "M.D., D.T.C.D.",
     speciality: "Pulmonology, Chest Medicine & General Medicine",
     category: "General Medicine",
     photo: "/images/doctors_clean/dr_g_venkatesan_white.webp",
     cardImage: null,
-    registrationNumber: "Verified Professor",
+    registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
-    experienceSummary: "Senior Professor and Specialist Consultant with extensive expertise in pulmonary medicine, tuberculosis, chest diseases, respiratory infections, and comprehensive internal medicine.",
+    experienceSummary: "Specialist Consultant with extensive expertise in pulmonary medicine, tuberculosis, chest diseases, respiratory infections, and comprehensive internal medicine.",
     specialInterests: [
       "Pulmonology, Asthma & Chronic Bronchitis",
       "Tuberculosis & Chest Diseases (D.T.C.D.)",
@@ -586,7 +578,7 @@ export const doctorsData = [
       "Comprehensive Adult Medical Consultations"
     ],
     rosterApproved: true,
-    verificationNotes: "PROF. DR. G. VENKATESAN M.D., D.T.C.D. On Appointment 8:30 PM, Monday to Saturday."
+    verificationNotes: "Prof. Dr. G. Venkatesan M.D., D.T.C.D. Consultation By Appointment."
   },
   // 17. RESERVED – Dr. Charleas (Position reserved for future addition; do not display card or profile yet)
   {
@@ -604,7 +596,7 @@ export const doctorsData = [
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
-    experienceSummary: "Consultant Medical Gastroenterologist with extensive expertise gained from 8 years of clinical association with Dr. T. S. Chandrasekar at MedIndia Hospitals, performing diagnostic and therapeutic endoscopy, ERCP, EUS, motility studies, and hepatobiliary interventions.",
+    experienceSummary: "Consultant Medical Gastroenterologist with 8 years of specialized clinical experience performing diagnostic and therapeutic endoscopy, ERCP, EUS, motility studies, and hepatobiliary interventions.",
     specialInterests: [
       "Gastrointestinal motility disorders (High-resolution manometry)",
       "Hepatobiliary disorders (NAFLD, viral hepatitis, chronic liver disease)",
@@ -623,11 +615,11 @@ export const doctorsData = [
       "FAGIE (2016): MedIndia Hospital (Affiliated to The Tamil Nadu Dr. MGR Medical University), Chennai"
     ],
     experienceDetails: [
-      "8 years of specialized experience in diagnostic & advanced therapeutic endoscopy, ERCP, EUS, Spyglass, and third-space endoscopy alongside Dr. T. S. Chandrasekar at MedIndia Hospitals"
+      "8 years of specialized experience in diagnostic & advanced therapeutic endoscopy, ERCP, EUS, Spyglass, and third-space endoscopy"
     ],
     academicResearch: [
       "Approximately 9 publications in peer-reviewed journals",
-      "Faculty and presenter at National and State chapter conferences of ISG and IMA"
+      "Presenter at National and State chapter conferences of ISG and IMA"
     ],
     memberships: [
       "IMA – Indian Medical Association",
@@ -641,7 +633,7 @@ export const doctorsData = [
     id: "dr-elan-cheralathan",
     slug: "dr-elan-cheralathan",
     name: "Prof. Dr. K. Elan Cheralathan",
-    title: "Professor & Senior Consultant Vascular Surgeon",
+    title: "Senior Consultant Vascular Surgeon",
     qualifications: "M.S, MCh Vascular Surgery",
     speciality: "Vascular & Endovascular Surgery",
     category: "Vascular Surgery",
@@ -652,7 +644,7 @@ export const doctorsData = [
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
-    experienceSummary: "Distinguished Professor and Senior Consultant Vascular Surgeon specializing in peripheral arterial diseases, varicose veins laser treatment, diabetic vascular foot complications, aortic aneurysms, and complex vascular trauma.",
+    experienceSummary: "Senior Consultant Vascular Surgeon specializing in peripheral arterial diseases, varicose veins laser treatment, diabetic vascular foot complications, aortic aneurysms, and complex vascular trauma.",
     specialInterests: [
       "Peripheral Vascular Disease & Arterial Reconstruction",
       "Endovenous Laser / RFA for Varicose Veins",
@@ -802,7 +794,7 @@ export const doctorsData = [
     id: "dr-meena-mahalingam",
     slug: "dr-meena-mahalingam",
     name: "Dr. Meena Mahalingam",
-    title: "Associate Professor in Obstetrics and Gynaecology, MMC, IOG",
+    title: null,
     qualifications: "MD, DGO, DNB, MRCOG, FICOG, MNAMS, CIMP, FAGE",
     speciality: "Obstetrics & Gynaecology",
     category: "Obstetrics & Gynaecology",
@@ -813,7 +805,7 @@ export const doctorsData = [
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
-    experienceSummary: "Associate Professor in Obstetrics and Gynaecology at MMC, IOG with 23 years of tertiary-care teaching institute experience, specializing in urogynaecology, endoscopy, microsurgery, high-risk obstetrics, and women's health at Sri Padmapriya Hospital, Adyar.",
+    experienceSummary: "Specialist in Obstetrics & Gynaecology with 23 years of clinical experience in a tertiary-care teaching hospital, specializing in urogynaecology, endoscopy, microsurgery, high-risk obstetrics, and women's health at Sri Padmapriya Hospital, Adyar.",
     specialInterests: [
       "Urogynaecology & Pelvic Floor Disorders",
       "Gynaecological Endoscopy & Minimally Invasive Surgery",
@@ -823,16 +815,10 @@ export const doctorsData = [
     specialTraining: [
       "Urogynaecology",
       "Microsurgery",
-      "Endoscopy",
-      "Instructor – Basic Newborn Care and Resuscitation Programme under IAP"
+      "Endoscopy"
     ],
     experienceDetails: [
-      "23 years in a tertiary-care teaching institute (MMC, IOG)"
-    ],
-    teachingExperience: [
-      "Master Trainer, EmONC",
-      "Faculty and organising member at national and international conferences",
-      "District instructor in IAP-NRP-FGM: training of healthcare workers in NRP"
+      "23 years of clinical experience in a tertiary-care teaching hospital"
     ],
     professionalRoles: [
       "Secretary, OGSSI (2025–2026)",
@@ -856,8 +842,7 @@ export const doctorsData = [
     ],
     communityParticipation: [
       "Adolescent health camps",
-      "Blood bank camps",
-      "District instructor in IAP-NRP-FGM: training of healthcare workers in NRP"
+      "Blood bank camps"
     ],
     awards: [
       "Scholarship from IUGA to attend an IUGA conference in Italy",
@@ -875,15 +860,15 @@ export const doctorsData = [
       "CIMP",
       "FAGE"
     ],
-    altText: "Dr. Meena Mahalingam - Associate Professor in Obstetrics and Gynaecology at Sri Padmapriya Hospital, Adyar, Chennai",
+    altText: "Dr. Meena Mahalingam - Obstetrics & Gynaecology at Sri Padmapriya Hospital, Adyar, Chennai",
     rosterApproved: true,
-    verificationNotes: "Associate Professor in Obstetrics and Gynaecology, MMC, IOG. MD, DGO, DNB, MRCOG, FICOG, MNAMS, CIMP, FAGE. Consultation by prior appointment."
+    verificationNotes: "Dr. Meena Mahalingam. MD, DGO, DNB, MRCOG, FICOG, MNAMS, CIMP, FAGE. Obstetrics & Gynaecology. Consultation By Appointment."
   },
   {
     id: "dr-d-narmadha",
     slug: "dr-d-narmadha",
     name: "Dr. D. Narmadha",
-    title: "Professor, Madras Medical College | Senior Consultant",
+    title: "Senior Consultant",
     qualifications: "MD, DNB, MRCOG, MNAMS, FICOG",
     speciality: "Obstetrics & Gynaecology",
     category: "Obstetrics & Gynaecology",
@@ -894,11 +879,7 @@ export const doctorsData = [
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
-    experienceSummary: "Professor at Madras Medical College and Senior Consultant with 24 years in Tamil Nadu Government Service, specializing in high-risk obstetrics, cardio-obstetrics, colposcopy, and comprehensive maternal healthcare at Sri Padmapriya Hospital, Adyar.",
-    professionalDesignations: [
-      "Professor, Madras Medical College",
-      "Senior Consultant, Chennai National Hospital & VS Hospital"
-    ],
+    experienceSummary: "Senior Consultant with 24 years of clinical experience, specializing in high-risk obstetrics, cardio-obstetrics, colposcopy, and comprehensive maternal healthcare at Sri Padmapriya Hospital, Adyar.",
     education: [
       "Graduated from Kilpauk Medical College",
       "Postgraduation from Madras Medical College"
@@ -909,11 +890,7 @@ export const doctorsData = [
       "Member of OGSSI Urogynaec Committee (2026)"
     ],
     experienceDetails: [
-      "In Tamil Nadu Government Service for the past 24 years",
-      "Undergraduate and postgraduate teacher for the past 18 years",
-      "Undergraduate and postgraduate examiner",
-      "State Trainer in Colposcopy and CEMONC Modules",
-      "Trained numerous batches of Medical Officers across the state in CEMONC, BMONC Centres and Colposcopy"
+      "24 years of clinical experience in Obstetrics & Gynaecology"
     ],
     awards: [
       "Presented various papers and posters at national and state-level conferences",
@@ -931,26 +908,26 @@ export const doctorsData = [
       "MNAMS",
       "FICOG"
     ],
-    altText: "Dr. D. Narmadha - Professor of Obstetrics and Gynaecology at Sri Padmapriya Hospital, Adyar, Chennai",
+    altText: "Dr. D. Narmadha - Obstetrics & Gynaecology at Sri Padmapriya Hospital, Adyar, Chennai",
     rosterApproved: true,
-    verificationNotes: "Professor, Madras Medical College. Senior Consultant. MD, DNB, MRCOG, MNAMS, FICOG. Consultation by prior appointment."
+    verificationNotes: "Dr. D. Narmadha. Senior Consultant. MD, DNB, MRCOG, MNAMS, FICOG. Consultation By Appointment."
   },
   {
     id: "dr-k-gowthame",
     slug: "dr-k-gowthame",
     name: "Dr. K. Gowthame",
-    title: "Assistant Professor & Consultant ENT, Head and Neck Surgeon",
+    title: "Consultant ENT, Head and Neck Surgeon",
     qualifications: "MBBS, MS (ENT)",
     speciality: "ENT, Head and Neck Surgery",
     category: "ENT, Head & Neck",
     photo: "/images/doctors_clean/dr_k_gowthame_white.webp",
     cardImage: "/images/cards/dr_k_gowthame_card.jpg",
-    registrationNumber: "Verified Faculty",
+    registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
-    experienceSummary: "Assistant Professor in the Department of ENT, Head and Neck Surgery at Chettinad Hospital and Research Institute. Highly skilled specialist providing advanced diagnosis and surgical treatment for ear, nose, throat, head, and neck pathologies.",
+    experienceSummary: "Consultant ENT, Head and Neck Surgeon providing advanced diagnosis and surgical treatment for ear, nose, throat, head, and neck pathologies.",
     specialInterests: [
       "Endoscopic Sinus & Nasal Surgeries",
       "Ear Micro-Surgery & Hearing Restoration",
@@ -958,7 +935,7 @@ export const doctorsData = [
       "Head and Neck Surgical Evaluation & Care"
     ],
     rosterApproved: false,
-    verificationNotes: "Assistant Professor Department of ENT, Head and Neck Surgery, Chettinad Hospital and Research Institute. Care and Cure ENT Clinic. Verified via visiting card."
+    verificationNotes: "Consultant ENT, Head and Neck Surgeon. Verified via visiting card."
   },
   {
     id: "dr-jacinth-chelliah-cornelius",
