@@ -786,6 +786,35 @@ export const doctorsData = [
     verificationNotes: "Registration No. 107903, OPD fee ₹800, and IP visit fee ₹1,000 documented. OPD consultation days require client confirmation."
   },
   {
+    id: "dr-pavithran",
+    slug: "dr-pavithran",
+    name: "Dr. Pavithran",
+    title: "Orthopaedic Consultant Surgeon",
+    qualifications: "MBBS, M.S. Ortho",
+    speciality: "Orthopaedics & Joint Care",
+    category: "Orthopaedics & Joint Care",
+    photo: "/images/doctors_clean/dr_pavithran_white.webp",
+    cardImage: "/images/cards/dr_pavithran_card.png",
+    registrationNumber: "Pending Verification",
+    isRegistrationVerified: false,
+    opdFee: "Pending Confirmation",
+    isFeeVerified: false,
+    schedule: "Consultation By Appointment",
+    isScheduleVerified: false,
+    availabilityType: "Consultation By Appointment",
+    experienceSummary: "Orthopaedic consultant surgeon specializing in trauma care, fracture management, joint health, and musculoskeletal rehabilitation.",
+    specialInterests: [
+      "Trauma & Fracture Management",
+      "Joint Pain & Arthritis Evaluation",
+      "Sports Injuries & Rehabilitation",
+      "Orthopaedic Surgical Consultation"
+    ],
+    privateCardPhone: "75488 00248",
+    privateCardEmail: "pavithran0028@gmail.com",
+    rosterApproved: true,
+    verificationNotes: "Card verified for qualifications (MBBS, M.S. Ortho). Hospital consultation fees and OPD timings pending confirmation."
+  },
+  {
     id: "dr-kalaivani-k",
     slug: "dr-kalaivani-k",
     name: "Dr. Kalaivani K",
@@ -957,35 +986,6 @@ export const doctorsData = [
     altText: "Dr. D. Narmadha - Professor of Obstetrics and Gynaecology at Sri Padmapriya Hospital, Adyar, Chennai",
     rosterApproved: true,
     verificationNotes: "Professor, Madras Medical College. Senior Consultant. MD, DNB, MRCOG, MNAMS, FICOG. Consultation by prior appointment."
-  },
-  {
-    id: "dr-pavithran",
-    slug: "dr-pavithran",
-    name: "Dr. Pavithran",
-    title: "Orthopaedic Consultant Surgeon",
-    qualifications: "MBBS, M.S. Ortho",
-    speciality: "Orthopaedics & Joint Care",
-    category: "Orthopaedics & Joint Care",
-    photo: "/images/doctors_clean/dr_pavithran_white.webp",
-    cardImage: "/images/cards/dr_pavithran_card.png",
-    registrationNumber: "Pending Verification",
-    isRegistrationVerified: false,
-    opdFee: "Pending Confirmation",
-    isFeeVerified: false,
-    schedule: "Consultation By Appointment",
-    isScheduleVerified: false,
-    availabilityType: "Consultation By Appointment",
-    experienceSummary: "Orthopaedic consultant surgeon specializing in trauma care, fracture management, joint health, and musculoskeletal rehabilitation.",
-    specialInterests: [
-      "Trauma & Fracture Management",
-      "Joint Pain & Arthritis Evaluation",
-      "Sports Injuries & Rehabilitation",
-      "Orthopaedic Surgical Consultation"
-    ],
-    privateCardPhone: "75488 00248",
-    privateCardEmail: "pavithran0028@gmail.com",
-    rosterApproved: false,
-    verificationNotes: "Card verified for qualifications (MBBS, M.S. Ortho). Hospital consultation fees and OPD timings pending confirmation."
   },
   {
     id: "dr-k-gowthame",
