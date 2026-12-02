@@ -56,9 +56,9 @@ export default function TermsOfUse() {
         </section>
 
         <section className="space-y-2">
-          <h2 className="font-display text-lg font-bold text-slate-900">4. Doctor Schedules and Consultation Charges</h2>
+          <h2 className="font-display text-lg font-bold text-slate-900">4. Doctor Schedules and Consultation Details</h2>
           <p>
-            Physician schedules, consulting timings, and fees are subject to operational changes depending on emergency surgeries, on-call commitments, and hospital admissions. All fees published on this website are transparent baseline indications and should be confirmed upon physical arrival at reception.
+            Physician schedules and consulting timings are subject to operational changes depending on emergency surgeries, on-call commitments, and hospital admissions. Consultation details should be confirmed directly with the hospital reception desk.
           </p>
         </section>
 

@@ -97,7 +97,7 @@ doctorsData.forEach(doc => {
     title: `${doc.name} – ${primary} in Adyar, Chennai | Sri Padmapriya Hospital`,
     desc: `Consult ${doc.name}, ${primary} at Sri Padmapriya Hospital, Adyar, Chennai. View qualifications, consultation timings (${doc.schedule}) and appointment information.`,
     h1: doc.name,
-    bodyText: `${doc.name} (${doc.qualifications}) is a ${doc.title} specializing in ${doc.speciality} at Sri Padmapriya Hospital, Adyar, Chennai. Consultation timings: ${doc.schedule}. Consultation fee: ${doc.opdFee || 'Available upon inquiry'}.`,
+    bodyText: `${doc.name} (${doc.qualifications}) is a ${doc.title} specializing in ${doc.speciality} at Sri Padmapriya Hospital, Adyar, Chennai. Consultation timings: ${doc.schedule}.`,
     isDoctorProfile: true
   });
 });

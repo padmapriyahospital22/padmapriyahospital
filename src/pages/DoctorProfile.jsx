@@ -124,15 +124,6 @@ export default function DoctorProfile() {
                 </div>
               )}
             </div>
-
-            <div className="mt-3 w-full max-w-xs p-3 rounded-md bg-[#FAF9FB] border border-[#E5E1E7] text-center">
-              <span className="text-[11px] font-semibold text-[#69636E] uppercase tracking-wider block">
-                OPD Consultation Fee
-              </span>
-              <span className="text-base font-bold text-[#78266F] mt-0.5 block">
-                {doctor.opdFee || "Pending Confirmation"}
-              </span>
-            </div>
           </div>
 
           {/* Right: Info */}

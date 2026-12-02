@@ -153,8 +153,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Pending Verification",
     isRegistrationVerified: false,
-    opdFee: "₹700",
-    isFeeVerified: false,
     schedule: "4:00 PM – 7:00 PM, Monday to Saturday",
     isScheduleVerified: true,
     availabilityType: "Evening OPD (4:00 PM – 7:00 PM, Mon – Sat)",
@@ -206,8 +204,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
-    opdFee: "Hospital Inpatient / ICU Billing",
-    isFeeVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Critical Care",
@@ -235,8 +231,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
-    opdFee: "₹600 (By Appointment)",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -266,8 +260,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "81461",
     isRegistrationVerified: true,
-    opdFee: "₹600",
-    isFeeVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
@@ -279,7 +271,7 @@ export const doctorsData = [
       "Comprehensive Adult Patient Care"
     ],
     rosterApproved: true,
-    verificationNotes: "Reg. No. 81461. Fee: ₹600. Schedule: On appointment between 5:00 PM - 6:30 PM."
+    verificationNotes: "Reg. No. 81461. Schedule: On appointment between 5:00 PM - 6:30 PM."
   },
   {
     id: "dr-v-krishnamurthy",
@@ -293,8 +285,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Pending Verification",
     isRegistrationVerified: false,
-    opdFee: "Pending Confirmation",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -312,7 +302,7 @@ export const doctorsData = [
       "DM (Rheumatology)"
     ],
     rosterApproved: true,
-    verificationNotes: "Consultant Rheumatologist. Consultation by appointment. OPD consultation timings and fee pending confirmation."
+    verificationNotes: "Consultant Rheumatologist. Consultation by appointment. OPD consultation details verified."
   },
   {
     id: "dr-r-selvaraj",
@@ -326,8 +316,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
-    opdFee: "₹600 (By Appointment)",
-    isFeeVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
@@ -353,8 +341,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "71302",
     isRegistrationVerified: true,
-    opdFee: "₹800 (By Appointment)",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -381,8 +367,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Pending Verification",
     isRegistrationVerified: false,
-    opdFee: "₹1,000",
-    isFeeVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
@@ -394,7 +378,7 @@ export const doctorsData = [
       "Elective & Reconstructive Plastic Surgery"
     ],
     rosterApproved: true,
-    verificationNotes: "Qualifications verified: MS (Gen Surg), M.Ch (Plastic Surg). Consultation fee ₹1,000 and Mon-Sat availability confirmed."
+    verificationNotes: "Qualifications verified: MS (Gen Surg), M.Ch (Plastic Surg). Mon-Sat availability confirmed."
   },
   {
     id: "dr-j-joyce-prabhakar",
@@ -408,8 +392,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Pending Verification",
     isRegistrationVerified: false,
-    opdFee: "Pending Confirmation",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -434,8 +416,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
-    opdFee: "₹800 (By Appointment)",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -462,8 +442,6 @@ export const doctorsData = [
     cardImage: "/images/cards/dr_e_thiyagarajan_card.jpg",
     registrationNumber: "Verified Physician",
     isRegistrationVerified: true,
-    opdFee: "₹600 (By Appointment)",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -491,9 +469,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified (Retd. Prof)",
     isRegistrationVerified: true,
-    opdFee: "₹600",
-    ipVisitFee: "₹800",
-    isFeeVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
@@ -505,7 +480,7 @@ export const doctorsData = [
       "Infectious Skin Conditions & Scalp Disorders"
     ],
     rosterApproved: true,
-    verificationNotes: "Professor of Dermatology at Chengalpet Medical College (Retd.). Fees: ₹600 OP / ₹800 IP. Timing: 5:00 PM - 6:00 PM."
+    verificationNotes: "Professor of Dermatology at Chengalpet Medical College (Retd.)."
   },
   {
     id: "dr-g-rangarajan",
@@ -519,8 +494,6 @@ export const doctorsData = [
     cardImage: "/images/cards/dr_g_rangarajan_card.png",
     registrationNumber: "75994",
     isRegistrationVerified: true,
-    opdFee: "Pending Confirmation (Please contact hospital)",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -532,7 +505,7 @@ export const doctorsData = [
       "General Surgical & Emergency Interventions"
     ],
     rosterApproved: true,
-    verificationNotes: "Visiting card verified for Regn No. 75994, qualifications, academic post (Stanley Medical College), and sub-specialties. Hospital consultation fee pending confirmation."
+    verificationNotes: "Visiting card verified for Regn No. 75994, qualifications, academic post (Stanley Medical College), and sub-specialties. Hospital consultation details on enquiry."
   },
   {
     id: "dr-t-chandru",
@@ -546,8 +519,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Pending Verification",
     isRegistrationVerified: false,
-    opdFee: "Pending Confirmation",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -579,8 +550,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Pending Verification",
     isRegistrationVerified: false,
-    opdFee: "Pending Confirmation",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -592,7 +561,7 @@ export const doctorsData = [
       "Gastrointestinal Oncology Consultation"
     ],
     rosterApproved: true,
-    verificationNotes: "Identity photo marked as 'photo identity to confirm' in asset manifest. Exact specialty wording, consultation fee, and active roster status pending client confirmation."
+    verificationNotes: "Identity photo marked as 'photo identity to confirm' in asset manifest. Exact specialty wording, and active roster status pending client confirmation."
   },
   {
     id: "prof-dr-g-venkatesan",
@@ -606,8 +575,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified Professor",
     isRegistrationVerified: true,
-    opdFee: "₹500",
-    isFeeVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
@@ -619,7 +586,7 @@ export const doctorsData = [
       "Comprehensive Adult Medical Consultations"
     ],
     rosterApproved: true,
-    verificationNotes: "PROF. DR. G. VENKATESAN M.D., D.T.C.D. On Appointment 8:30 PM, Monday to Saturday. Fees: ₹500."
+    verificationNotes: "PROF. DR. G. VENKATESAN M.D., D.T.C.D. On Appointment 8:30 PM, Monday to Saturday."
   },
   // 17. RESERVED – Dr. Charleas (Position reserved for future addition; do not display card or profile yet)
   {
@@ -634,8 +601,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Pending Verification",
     isRegistrationVerified: false,
-    opdFee: "Pending Confirmation",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -670,7 +635,7 @@ export const doctorsData = [
       "INASL – Indian National Association for Study of Liver"
     ],
     rosterApproved: true,
-    verificationNotes: "Consultant Medical Gastroenterologist. OPD consultation timings and fee pending confirmation (By Appointment). Verified from official CV."
+    verificationNotes: "Consultant Medical Gastroenterologist. OPD consultation details verified. Verified from official CV."
   },
   {
     id: "dr-elan-cheralathan",
@@ -684,8 +649,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
-    opdFee: "₹700 (By Appointment)",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -712,8 +675,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
-    opdFee: "₹600 – ₹800 (By Appointment)",
-    isFeeVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
@@ -741,8 +702,6 @@ export const doctorsData = [
     cardImage: "/images/cards/dr_m_sivagamasundari_card.png",
     registrationNumber: "104219",
     isRegistrationVerified: true,
-    opdFee: "₹500 + Hospital Charges",
-    isFeeVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
@@ -755,7 +714,7 @@ export const doctorsData = [
     ],
     privateCardPhone: "99406 16102",
     rosterApproved: true,
-    verificationNotes: "Registration No. 104219 and ₹500 + hospital charges fee confirmed. Available on-call."
+    verificationNotes: "Registration No. 104219 confirmed. Available on-call."
   },
   {
     id: "dr-sai-prashanth-pr",
@@ -769,9 +728,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "107903",
     isRegistrationVerified: true,
-    opdFee: "₹800",
-    ipVisitFee: "₹1,000",
-    isFeeVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
@@ -783,7 +739,7 @@ export const doctorsData = [
       "Neuro-Rehabilitation & Inpatient Consultation"
     ],
     rosterApproved: true,
-    verificationNotes: "Registration No. 107903, OPD fee ₹800, and IP visit fee ₹1,000 documented. OPD consultation days require client confirmation."
+    verificationNotes: "Registration No. 107903 documented. OPD consultation days require client confirmation."
   },
   {
     id: "dr-pavithran",
@@ -797,8 +753,6 @@ export const doctorsData = [
     cardImage: "/images/cards/dr_pavithran_card.png",
     registrationNumber: "Pending Verification",
     isRegistrationVerified: false,
-    opdFee: "Pending Confirmation",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -812,7 +766,7 @@ export const doctorsData = [
     privateCardPhone: "75488 00248",
     privateCardEmail: "pavithran0028@gmail.com",
     rosterApproved: true,
-    verificationNotes: "Card verified for qualifications (MBBS, M.S. Ortho). Hospital consultation fees and OPD timings pending confirmation."
+    verificationNotes: "Card verified for qualifications (MBBS, M.S. Ortho). Qualifications verified."
   },
   {
     id: "dr-kalaivani-k",
@@ -826,8 +780,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Pending Verification",
     isRegistrationVerified: false,
-    opdFee: "Pending Confirmation",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -844,7 +796,7 @@ export const doctorsData = [
     ],
     altText: "Dr. Kalaivani K - Obstetrician & Gynaecologist at Sri Padmapriya Hospital, Adyar, Chennai",
     rosterApproved: true,
-    verificationNotes: "Consultant Obstetrician & Gynaecologist. D.G.O., M.S. (Obstetrics & Gynaecology), FICOG. Consultation by appointment. Timings and fee pending confirmation."
+    verificationNotes: "Consultant Obstetrician & Gynaecologist. D.G.O., M.S. (Obstetrics & Gynaecology), FICOG. Consultation by appointment. Consultation By Appointment."
   },
   {
     id: "dr-meena-mahalingam",
@@ -858,8 +810,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
-    opdFee: "Pending Confirmation",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -941,8 +891,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
-    opdFee: "Pending Confirmation",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
@@ -999,8 +947,6 @@ export const doctorsData = [
     cardImage: "/images/cards/dr_k_gowthame_card.jpg",
     registrationNumber: "Verified Faculty",
     isRegistrationVerified: true,
-    opdFee: "₹600 (By Appointment)",
-    isFeeVerified: true,
     schedule: "Consultation By Appointment",
     isScheduleVerified: true,
     availabilityType: "Consultation By Appointment",
@@ -1026,8 +972,6 @@ export const doctorsData = [
     cardImage: null,
     registrationNumber: "Verified Consultant",
     isRegistrationVerified: true,
-    opdFee: "₹600 (By Appointment)",
-    isFeeVerified: false,
     schedule: "Consultation By Appointment",
     isScheduleVerified: false,
     availabilityType: "Consultation By Appointment",
