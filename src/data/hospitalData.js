@@ -935,6 +935,32 @@ export const doctorsData = [
     rosterApproved: true,
     verificationNotes: "Professor, Madras Medical College. Senior Consultant. MD, DNB, MRCOG, MNAMS, FICOG. Consultation by prior appointment."
   },
+  {
+    id: "dr-j-joyce-prabhakar",
+    slug: "dr-j-joyce-prabhakar",
+    name: "Dr. J. Joyce Prabhakar",
+    title: "Consultant General Surgeon",
+    qualifications: "MBBS, MS (General Surgery)",
+    speciality: "General Surgery",
+    category: "General & Laparoscopic Surgery",
+    photo: "/images/doctors_clean/dr_j_joyce_prabhakar_white.webp",
+    cardImage: null,
+    registrationNumber: "Pending Verification",
+    isRegistrationVerified: false,
+    opdFee: "Pending Confirmation",
+    isFeeVerified: false,
+    schedule: "Consultation By Appointment",
+    isScheduleVerified: false,
+    availabilityType: "Consultation By Appointment",
+    experienceSummary: "Consultant General Surgeon providing General Surgery consultations at Sri Padmapriya Hospital, Adyar.",
+    qualificationsList: [
+      "MBBS",
+      "MS (General Surgery)"
+    ],
+    altText: "Dr. J. Joyce Prabhakar - Consultant General Surgeon at Sri Padmapriya Hospital, Adyar, Chennai",
+    rosterApproved: true,
+    verificationNotes: "Consultant General Surgeon. MBBS, MS (General Surgery). General Surgery. Consultation By Appointment."
+  },
     {id: "dr-k-gowthame",
     slug: "dr-k-gowthame",
     name: "Dr. K. Gowthame",
