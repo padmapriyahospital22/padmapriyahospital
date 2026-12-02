@@ -70,7 +70,8 @@ export default function DoctorCard({ doctor }) {
           </Link>
 
           <Link
-            to={`/appointment?doctor=${encodeURIComponent(doctor.name)}`}
+            to="/appointment"
+            state={{ doctorName: doctor.name }}
             className="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-[#78266F] to-[#482047] hover:from-[#651f5e] hover:to-[#3b193a] text-white text-xs font-bold transition-all shadow-xs hover:shadow-sm"
           >
             Enquire

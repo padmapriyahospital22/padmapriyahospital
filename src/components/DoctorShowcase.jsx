@@ -309,7 +309,8 @@ export default function DoctorShowcase({
           {/* Action CTAs with Gradient Buttons */}
           <div className="pt-2 border-t border-white/15 flex flex-wrap items-center gap-3">
             <Link
-              to={`/appointment?doctor=${encodeURIComponent(currentDoctor.name)}`}
+              to="/appointment"
+              state={{ doctorName: currentDoctor.name }}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-white via-slate-100 to-white hover:from-slate-100 hover:to-slate-200 text-[#482047] text-xs sm:text-sm font-bold transition-all shadow-md hover:shadow-lg active:scale-[0.98]"
             >
               <Calendar className="w-4 h-4 text-[#78266F]" />

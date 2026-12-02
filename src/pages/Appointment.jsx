@@ -1,5 +1,5 @@
-import React from 'react';
-import { useSearchParams } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { useSearchParams, useLocation, useNavigate } from 'react-router-dom';
 import { Phone, Clock, MapPin, Check } from 'lucide-react';
 import { hospitalInfo } from '../data/hospitalData';
 import AppointmentForm from '../components/AppointmentForm';
@@ -7,7 +7,29 @@ import SEOHead from '../components/SEOHead';
 
 export default function Appointment() {
   const [searchParams] = useSearchParams();
-  const defaultDoctor = searchParams.get('doctor') || "";
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const [defaultDoctor, setDefaultDoctor] = useState(() => {
+    const fromState = location.state?.doctorName;
+    const fromQuery = searchParams.get('doctor');
+    const fromMemory = typeof window !== 'undefined' ? window.__sphPrefillDoctor : '';
+    return fromState || fromQuery || fromMemory || "";
+  });
+
+  useEffect(() => {
+    if (location.state?.doctorName) {
+      setDefaultDoctor(location.state.doctorName);
+    } else if (searchParams.get('doctor')) {
+      const doc = searchParams.get('doctor');
+      setDefaultDoctor(doc);
+      // Remove ?doctor= from the URL immediately so GA4 never captures doctor query parameters
+      navigate('/appointment', { replace: true, state: { doctorName: doc } });
+    } else if (typeof window !== 'undefined' && window.__sphPrefillDoctor) {
+      setDefaultDoctor(window.__sphPrefillDoctor);
+      delete window.__sphPrefillDoctor;
+    }
+  }, [location.state, searchParams, navigate]);
 
   return (
     <div className="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">

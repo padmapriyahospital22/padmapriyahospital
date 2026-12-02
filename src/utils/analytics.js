@@ -36,6 +36,13 @@ export const trackPageView = (path, title) => {
       pageLocation = 'https://www.padmapriyahospital.com/doctors/profile';
     }
 
+    // Update GA4 page context without query strings or doctor slugs before emitting page_view
+    window.gtag('set', {
+      page_path: pagePath,
+      page_location: pageLocation,
+      page_title: pageTitle
+    });
+
     window.gtag('event', 'page_view', {
       page_path: pagePath,
       page_location: pageLocation,

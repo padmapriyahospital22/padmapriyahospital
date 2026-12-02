@@ -15,8 +15,28 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      var _sphRawPath = window.location.pathname || '/';
+      if (_sphRawPath === '/appointment' && window.location.search) {
+        try {
+          var _sphParams = new URLSearchParams(window.location.search);
+          var _sphDoc = _sphParams.get('doctor');
+          if (_sphDoc) {
+            window.__sphPrefillDoctor = _sphDoc;
+            _sphParams.delete('doctor');
+            var _sphRest = _sphParams.toString();
+            window.history.replaceState(null, '', _sphRawPath + (_sphRest ? '?' + _sphRest : ''));
+          }
+        } catch (e) {}
+      }
+      var _sphIsDocProfile = _sphRawPath.indexOf('/doctors/') === 0 && _sphRawPath !== '/doctors/' && _sphRawPath !== '/doctors';
+      var _sphSafePath = _sphIsDocProfile ? '/doctors/profile' : _sphRawPath;
+      var _sphSafeTitle = _sphIsDocProfile ? 'Doctor Profile | Sri Padmapriya Hospital' : document.title;
+      var _sphSafeLocation = window.location.origin + _sphSafePath;
       gtag('config', 'G-HCCT6R638G', {
-        send_page_view: true
+        send_page_view: true,
+        page_path: _sphSafePath,
+        page_title: _sphSafeTitle,
+        page_location: _sphSafeLocation
       });
     </script>
 
