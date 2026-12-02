@@ -38,6 +38,12 @@ export default function DoctorCard({ doctor }) {
             </Link>
           </h3>
 
+          {doctor.slug === 'dr-ishwarya-muralidharan' && doctor.hospitalDesignation && (
+            <p className="text-xs font-bold text-[#155943] mt-0.5">
+              {doctor.hospitalDesignation}
+            </p>
+          )}
+
           {doctor.title && (
             <p className="text-xs font-semibold text-[#78266F] mt-0.5">
               {doctor.title}

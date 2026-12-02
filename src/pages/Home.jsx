@@ -230,7 +230,7 @@ export default function Home() {
                 Now, under new management, we have renewed our commitment to providing comprehensive, affordable, and advanced medical care.
               </p>
               <p className="text-xs sm:text-sm text-[#69636E] leading-relaxed">
-                The hospital is led by <strong className="text-[#24212A]">Dr. K. Kanmani Ganesh, Senior Gynaecologist</strong> and <strong className="text-[#24212A]">Dr. G. Gokulakrishnan, Critical Care Consultant</strong>, bringing together expertise in women's health and critical care to serve our community better.
+                The hospital is led by <strong className="text-[#24212A]">Dr. K. Kanmani Ganesh, Senior Gynaecologist</strong>, <strong className="text-[#24212A]">Dr. G. Gokulakrishnan, Critical Care Consultant</strong>, and <strong className="text-[#24212A]">Dr. Ishwarya Muralidharan, Director – Sri Padmapriya Hospital</strong>, bringing together expertise in women's health, critical care, and family healthcare to serve our community better.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs text-[#24212A]">

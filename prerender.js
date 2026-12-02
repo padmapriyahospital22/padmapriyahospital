@@ -29,14 +29,14 @@ const pages = [
     title: 'About Us | Sri Padmapriya Hospital, Adyar, Chennai',
     desc: 'Established in 2001 in Indira Nagar, Adyar, Chennai, Sri Padmapriya Hospital provides dedicated outpatient specialist consultations, diagnostic services, and focused inpatient clinical care.',
     h1: 'About Sri Padmapriya Hospital',
-    bodyText: 'For over 25 years, Padmapriya Hospital has been a trusted name in healthcare at 1st Avenue, Indira Nagar, Adyar, Chennai. Now under new management led by Dr. K. Kanmani Ganesh, Senior Gynaecologist and Dr. G. Gokulakrishnan, Critical Care Consultant.'
+    bodyText: 'For over 25 years, Padmapriya Hospital has been a trusted name in healthcare at 1st Avenue, Indira Nagar, Adyar, Chennai. Now under new management led by Dr. K. Kanmani Ganesh, Senior Gynaecologist, Dr. G. Gokulakrishnan, Critical Care Consultant, and Dr. Ishwarya Muralidharan, Director – Sri Padmapriya Hospital.'
   },
   {
     path: '/doctors',
     title: 'Our Specialist Doctors in Adyar, Chennai | Sri Padmapriya Hospital',
     desc: 'Meet the specialist doctors at Sri Padmapriya Hospital, Adyar, Chennai. Explore medical specialties, doctor qualifications and appointment information.',
     h1: 'Consultant Physicians & Surgeons',
-    bodyText: 'Meet our panel of 25 verified medical and surgical specialists practicing across clinical departments at Sri Padmapriya Hospital, Adyar.'
+    bodyText: 'Meet our panel of 24 verified medical and surgical specialists practicing across clinical departments at Sri Padmapriya Hospital, Adyar.'
   },
   {
     path: '/specialities',

@@ -65,7 +65,7 @@ export default function About() {
           Now, under new management, we have renewed our commitment to providing comprehensive, affordable, and advanced medical care.
         </p>
         <p className="text-xs sm:text-sm text-[#69636E] leading-relaxed">
-          The hospital is led by <strong className="text-[#24212A]">Dr. K. Kanmani Ganesh, Senior Gynaecologist</strong> and <strong className="text-[#24212A]">Dr. G. Gokulakrishnan, Critical Care Consultant</strong>, bringing together expertise in women's health and critical care to serve our community better.
+          The hospital is led by <strong className="text-[#24212A]">Dr. K. Kanmani Ganesh, Senior Gynaecologist</strong>, <strong className="text-[#24212A]">Dr. G. Gokulakrishnan, Critical Care Consultant</strong>, and <strong className="text-[#24212A]">Dr. Ishwarya Muralidharan, Director – Sri Padmapriya Hospital</strong>, bringing together expertise in women's health, critical care, and family healthcare to serve our community better.
         </p>
       </div>
 
@@ -74,7 +74,7 @@ export default function About() {
         <h2 className="text-lg font-bold text-[#24212A] mb-4">
           Hospital Leadership
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="bg-white p-6 rounded-md border border-[#E5E1E7] space-y-2">
             <span className="text-[11px] font-bold uppercase tracking-wider text-[#78266F]">
               Clinical Leadership — Women's Health
@@ -102,6 +102,24 @@ export default function About() {
             </p>
             <p className="text-xs text-[#69636E] leading-relaxed pt-1">
               Overseeing 24/7 ICU supervision, round-the-clock emergency casualty stabilization, and multidisciplinary critical care monitoring for medical and surgical inpatients.
+            </p>
+          </div>
+
+          <div className="bg-white p-6 rounded-md border border-[#E5E1E7] space-y-2">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#78266F]">
+              Hospital Leadership — Family Healthcare
+            </span>
+            <h3 className="text-base font-bold text-[#24212A]">
+              Dr. Ishwarya Muralidharan
+            </h3>
+            <p className="text-xs font-semibold text-[#155943]">
+              Director – Sri Padmapriya Hospital
+            </p>
+            <p className="text-xs font-semibold text-[#78266F]">
+              Family Healthcare Consultant | Nutrition &amp; Diet Counselling
+            </p>
+            <p className="text-xs text-[#69636E] leading-relaxed pt-1">
+              Guiding family healthcare services, nutrition &amp; diet counselling, preventive wellness, and patient-focused clinical care across the hospital.
             </p>
           </div>
         </div>
